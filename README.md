@@ -4,9 +4,9 @@ A verified list of Black Friday and Cyber Monday 2026 deals on AI tools and the 
 
 **Browse, search and filter the list at [somi.ai/black-friday](https://somi.ai/black-friday).**
 
-111 deals · last checked 28 November 2026 · [add yours](#submit-a-deal)
+112 deals · last checked 28 November 2026 · [add yours](#submit-a-deal)
 
-The first 38 deals below were checked by Somi against the vendor's own pricing or sale page. The [community-listed](#community-listed-ai-tools) deals were imported from other open lists and have not been re-checked by us. Dates and codes are shown only when the source gives them.
+The first 39 deals below were checked by Somi against the vendor's own pricing or sale page. The [community-listed](#community-listed-ai-tools) deals were imported from other open lists and have not been re-checked by us. Dates and codes are shown only when the source gives them.
 
 ## Sponsored
 
@@ -19,7 +19,7 @@ The first 38 deals below were checked by Somi against the vendor's own pricing o
 - [Marketing](#marketing) (13)
 - [Creative](#creative) (9)
 - [Websites](#websites) (3)
-- [Productivity](#productivity) (9)
+- [Productivity](#productivity) (10)
 - [Developer tools](#developer-tools) (4)
 - [Community-listed AI tools](#community-listed-ai-tools) (73)
 
@@ -76,6 +76,7 @@ The first 38 deals below were checked by Somi against the vendor's own pricing o
 | [**AGNT**](https://agnt.gg/pricing) | Desktop AI agent platform for building agents and workflows that run on your computer or a dedicated cloud instance. Windows, macOS and Linux. | 40% off the first year of yearly plans: Pro $290 → $174, Team $990 → $594 (code: `BLACKFRIDAY`). Renews at the regular yearly price. | 18 Nov 2026 – 30 Nov 2026 |
 | [**Vibe Island**](https://vibeisland.app/) | Mac notch panel for Claude Code, Codex, Cursor and 27 more AI coding agents. Approve requests, answer questions, or jump back to the terminal tab. | 40% off, one-time: 1 Mac $11.99 (was $19.99), 2 Macs $21.99, 3 Macs $31.99. Applied at checkout, no code. | 25 Nov 2026 – 1 Dec 2026 |
 | [**RewriteBar**](https://rewritebar.com/black-friday) | AI writing assistant in the Mac menu bar that fixes grammar, rewrites and translates text in any app, using your own API keys or local models. | 50% off one-time licenses: Standard $29 → $14.50, Pro $59 → $29.50, auto-applied at checkout (code: `BF2026`). Extra devices and the first year of Gateway are half price too. | 2 Nov 2026 – 3 Dec 2026 |
+| [**Taskade**](https://www.taskade.com/pricing) | Taskade Genesis turns one prompt into a working app; Taskade EVE is the agent in the workspace that remembers the work and runs the next step. | 30% off the first year on a yearly plan for new subscribers (code: `CYBER`). Type CYBER on the payment page at checkout. Pro from $10/mo billed yearly ($120) before the code. Monthly Starter, Pro, and Business do not qualify. Enterprise and one-time license excluded. 500 uses. | Until 31 Dec 2026 |
 
 ## Developer tools
 
